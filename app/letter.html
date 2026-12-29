@@ -42,6 +42,7 @@ td.num, th.num { text-align: right; white-space: nowrap; }
 <div class="tools"><button type="button" onclick="window.print()">Print or save as PDF</button></div>
 <div id="out"><div class="msg">Preparing your letter.</div></div>
 <script>
+var BHHMAIL = "info" + String.fromCharCode(64) + "britishheritagehosts.com";
 (function () {
   "use strict";
   var FN = "https://pwqdzitsezblncmewxsf.supabase.co/functions/v1/Payments";
@@ -62,7 +63,7 @@ td.num, th.num { text-align: right; white-space: nowrap; }
       }).join("");
       document.getElementById("out").innerHTML =
         '<div class="page">' +
-        '<div class="head"><div class="brand">BRITISH HERITAGE HOSTS</div><div class="addr">British Heritage Hosts Ltd<br>Monomark House, 27 Old Gloucester Street<br>London WC1N 3AX, United Kingdom<br>info@britishheritagehosts.com<br>Company No. 17103555</div></div>' +
+        '<div class="head"><div class="brand">BRITISH HERITAGE HOSTS</div><div class="addr">British Heritage Hosts Ltd<br>Monomark House, 27 Old Gloucester Street<br>London WC1N 3AX, United Kingdom<br>' + BHHMAIL + '<br>Company No. 17103555</div></div>' +
         "<p>Date of this letter: " + esc(nice(new Date().toISOString())) + "</p>" +
         "<h1>Booking confirmation</h1>" +
         "<p>To whom it may concern,</p>" +
@@ -76,7 +77,7 @@ td.num, th.num { text-align: right; white-space: nowrap; }
         "</table>" +
         "<table><tr><th>Date</th><th>Experience</th><th>Party</th><th class=\"num\">Price</th></tr>" + rows + "</table>" +
         "<p>This letter confirms the booking and payment only. Accommodation, flights and entry to the United Kingdom are arranged by the guest and are not part of this booking.</p>" +
-        "<p>To confirm this letter is genuine, please write to info@britishheritagehosts.com quoting the booking reference.</p>" +
+        "<p>To confirm this letter is genuine, please write to " + BHHMAIL + " quoting the booking reference.</p>" +
         '<div class="sign"><p>Yours faithfully,</p><p><strong>British Heritage Hosts Ltd</strong></p></div>' +
         '<div class="foot">British Heritage Hosts Ltd is registered in England and Wales, Company No. 17103555. Registered office: Monomark House, 27 Old Gloucester Street, London WC1N 3AX.</div>' +
         "</div>";
