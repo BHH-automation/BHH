@@ -73,7 +73,8 @@ a.retry:hover { background: var(--gold); color: var(--navy); }
   <div class="rule"></div>
   <a class="retry" href="/">Try again</a>
   <p class="foot">British Heritage Hosts Ltd<br>
-  <a href="mailto:enquiries@britishheritagehosts.com">enquiries@britishheritagehosts.com</a></p>
+  <a data-bhh-mail="enquiries">Email</a></p>
 </div>
+<script>/* Shows the BHH email address to people without writing it in the page code, so robots cannot collect it (29 Dec 2026) */(function(){var d="moc.stsohegatirehhsitirb".split("").reverse().join("");var n=document.querySelectorAll("[data-bhh-mail]");for(var i=0;i<n.length;i++){var el=n[i];var m=el.getAttribute("data-bhh-mail")+String.fromCharCode(64)+d;el.textContent=m;var a=el.tagName==="A"?el:el.closest("a");if(a){a.setAttribute("href","mailto:"+m);}}})();</script>
 </body>
 </html>

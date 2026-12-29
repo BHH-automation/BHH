@@ -18,12 +18,12 @@
     sending: "جارٍ الإرسال…",
     ready: "شكرًا لكم. وصلنا طلبكم، وسنرسل إليكم بيانات المزوّد بالبريد الإلكتروني، غالبًا في اليوم نفسه. يكون الحجز والدفع مع المزوّد مباشرة.",
     held: function (t) { return "شكرًا لكم. وصلنا طلبكم، وسنرسل إليكم بيانات المزوّد بالبريد الإلكتروني يوم " + t + " بتوقيت لندن. يكون الحجز والدفع مع المزوّد مباشرة."; },
-    failed: "تعذّر إرسال طلبكم. يرجى المحاولة مرة أخرى، أو مراسلتنا على info@britishheritagehosts.com."
+    failed: "تعذّر إرسال طلبكم. يرجى المحاولة مرة أخرى بعد دقائق."
   } : {
     sending: "Sending…",
     ready: "Thank you. Your request has reached us and we will email you the provider's details, usually the same day. The booking and the payment are made directly with the provider.",
     held: function (t) { return "Thank you. Your request has reached us and we will email you the provider's details on " + t + ", London time. The booking and the payment are made directly with the provider."; },
-    failed: "Your request could not be sent. Please try again, or write to us at info@britishheritagehosts.com."
+    failed: "Your request could not be sent. Please try again in a few minutes."
   };
 
   function val(name) { var f = form.elements[name]; return f ? String(f.value || "").trim() : ""; }

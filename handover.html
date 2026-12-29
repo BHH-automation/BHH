@@ -366,7 +366,7 @@
   </section>
 
   <footer class="legal">
-    British Heritage Hosts &middot; enquiries@britishheritagehosts.com<br>
+    British Heritage Hosts &middot; <span data-bhh-mail="enquiries">Email</span><br>
     This record is retained as evidence of the condition of the venue.
   </footer>
 </div>
@@ -947,5 +947,6 @@
   }
 })();
 </script>
+<script>/* Shows the BHH email address to people without writing it in the page code, so robots cannot collect it (29 Dec 2026) */(function(){var d="moc.stsohegatirehhsitirb".split("").reverse().join("");var n=document.querySelectorAll("[data-bhh-mail]");for(var i=0;i<n.length;i++){var el=n[i];var m=el.getAttribute("data-bhh-mail")+String.fromCharCode(64)+d;el.textContent=m;var a=el.tagName==="A"?el:el.closest("a");if(a){a.setAttribute("href","mailto:"+m);}}})();</script>
 </body>
 </html>
